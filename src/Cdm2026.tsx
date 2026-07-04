@@ -30,7 +30,7 @@ interface GroupeJour {
   phase: { key: string; label: string } | null; // badge de phase si le jour est homogène et hors poules
 }
 
-const MATCHS: Match[] = [[1,"2026-06-11T19:00Z","Mexique","Afrique du Sud","Gr. A","Mexico City"],[2,"2026-06-12T02:00Z","Corée du Sud","Tchéquie","Gr. A","Guadalajara"],[3,"2026-06-18T16:00Z","Tchéquie","Afrique du Sud","Gr. A","Atlanta"],[4,"2026-06-19T01:00Z","Mexique","Corée du Sud","Gr. A","Guadalajara"],[5,"2026-06-25T01:00Z","Tchéquie","Mexique","Gr. A","Mexico City"],[6,"2026-06-25T01:00Z","Afrique du Sud","Corée du Sud","Gr. A","Monterrey"],[7,"2026-06-12T19:00Z","Canada","Bosnie-Herz.","Gr. B","Toronto"],[8,"2026-06-13T19:00Z","Qatar","Suisse","Gr. B","San Francisco Bay Area"],[9,"2026-06-18T19:00Z","Suisse","Bosnie-Herz.","Gr. B","Los Angeles"],[10,"2026-06-18T22:00Z","Canada","Qatar","Gr. B","Vancouver"],[11,"2026-06-24T19:00Z","Suisse","Canada","Gr. B","Vancouver"],[12,"2026-06-24T19:00Z","Bosnie-Herz.","Qatar","Gr. B","Seattle"],[13,"2026-06-13T22:00Z","Brésil","Maroc","Gr. C","New York/New Jersey"],[14,"2026-06-14T01:00Z","Haïti","Écosse","Gr. C","Boston"],[15,"2026-06-19T22:00Z","Écosse","Maroc","Gr. C","Boston"],[16,"2026-06-20T00:30Z","Brésil","Haïti","Gr. C","Philadelphia"],[17,"2026-06-24T22:00Z","Écosse","Brésil","Gr. C","Miami"],[18,"2026-06-24T22:00Z","Maroc","Haïti","Gr. C","Atlanta"],[19,"2026-06-13T01:00Z","États-Unis","Paraguay","Gr. D","Los Angeles"],[20,"2026-06-14T04:00Z","Australie","Turquie","Gr. D","Vancouver"],[21,"2026-06-19T19:00Z","États-Unis","Australie","Gr. D","Seattle"],[22,"2026-06-20T03:00Z","Turquie","Paraguay","Gr. D","San Francisco Bay Area"],[23,"2026-06-26T02:00Z","Turquie","États-Unis","Gr. D","Los Angeles"],[24,"2026-06-26T02:00Z","Paraguay","Australie","Gr. D","San Francisco Bay Area"],[25,"2026-06-14T17:00Z","Allemagne","Curaçao","Gr. E","Houston"],[26,"2026-06-14T23:00Z","Côte d'Ivoire","Équateur","Gr. E","Philadelphia"],[27,"2026-06-20T20:00Z","Allemagne","Côte d'Ivoire","Gr. E","Toronto"],[28,"2026-06-21T00:00Z","Équateur","Curaçao","Gr. E","Kansas City"],[29,"2026-06-25T20:00Z","Curaçao","Côte d'Ivoire","Gr. E","Philadelphia"],[30,"2026-06-25T20:00Z","Équateur","Allemagne","Gr. E","New York/New Jersey"],[31,"2026-06-14T20:00Z","Pays-Bas","Japon","Gr. F","Dallas"],[32,"2026-06-15T02:00Z","Suède","Tunisie","Gr. F","Monterrey"],[33,"2026-06-20T17:00Z","Pays-Bas","Suède","Gr. F","Houston"],[34,"2026-06-21T04:00Z","Tunisie","Japon","Gr. F","Monterrey"],[35,"2026-06-25T23:00Z","Japon","Suède","Gr. F","Dallas"],[36,"2026-06-25T23:00Z","Tunisie","Pays-Bas","Gr. F","Kansas City"],[37,"2026-06-15T19:00Z","Belgique","Égypte","Gr. G","Seattle"],[38,"2026-06-16T01:00Z","Iran","Nlle-Zélande","Gr. G","Los Angeles"],[39,"2026-06-21T19:00Z","Belgique","Iran","Gr. G","Los Angeles"],[40,"2026-06-22T01:00Z","Nlle-Zélande","Égypte","Gr. G","Vancouver"],[41,"2026-06-27T03:00Z","Égypte","Iran","Gr. G","Seattle"],[42,"2026-06-27T03:00Z","Nlle-Zélande","Belgique","Gr. G","Vancouver"],[43,"2026-06-15T16:00Z","Espagne","Cap-Vert","Gr. H","Atlanta"],[44,"2026-06-15T22:00Z","Arabie saoudite","Uruguay","Gr. H","Miami"],[45,"2026-06-21T16:00Z","Espagne","Arabie saoudite","Gr. H","Atlanta"],[46,"2026-06-21T22:00Z","Uruguay","Cap-Vert","Gr. H","Miami"],[47,"2026-06-27T00:00Z","Cap-Vert","Arabie saoudite","Gr. H","Houston"],[48,"2026-06-27T00:00Z","Uruguay","Espagne","Gr. H","Guadalajara"],[49,"2026-06-16T19:00Z","France","Sénégal","Gr. I","New York/New Jersey"],[50,"2026-06-16T22:00Z","Irak","Norvège","Gr. I","Boston"],[51,"2026-06-22T21:00Z","France","Irak","Gr. I","Philadelphia"],[52,"2026-06-23T00:00Z","Norvège","Sénégal","Gr. I","New York/New Jersey"],[53,"2026-06-26T19:00Z","Norvège","France","Gr. I","Boston"],[54,"2026-06-26T19:00Z","Sénégal","Irak","Gr. I","Toronto"],[55,"2026-06-17T01:00Z","Argentine","Algérie","Gr. J","Kansas City"],[56,"2026-06-17T04:00Z","Autriche","Jordanie","Gr. J","San Francisco Bay Area"],[57,"2026-06-22T17:00Z","Argentine","Autriche","Gr. J","Dallas"],[58,"2026-06-23T03:00Z","Jordanie","Algérie","Gr. J","San Francisco Bay Area"],[59,"2026-06-28T02:00Z","Algérie","Autriche","Gr. J","Kansas City"],[60,"2026-06-28T02:00Z","Jordanie","Argentine","Gr. J","Dallas"],[61,"2026-06-17T17:00Z","Portugal","RD Congo","Gr. K","Houston"],[62,"2026-06-18T02:00Z","Ouzbékistan","Colombie","Gr. K","Mexico City"],[63,"2026-06-23T17:00Z","Portugal","Ouzbékistan","Gr. K","Houston"],[64,"2026-06-24T02:00Z","Colombie","RD Congo","Gr. K","Guadalajara"],[65,"2026-06-27T23:30Z","Colombie","Portugal","Gr. K","Miami"],[66,"2026-06-27T23:30Z","RD Congo","Ouzbékistan","Gr. K","Atlanta"],[67,"2026-06-17T20:00Z","Angleterre","Croatie","Gr. L","Dallas"],[68,"2026-06-17T23:00Z","Ghana","Panama","Gr. L","Toronto"],[69,"2026-06-23T20:00Z","Angleterre","Ghana","Gr. L","Boston"],[70,"2026-06-23T23:00Z","Panama","Croatie","Gr. L","Toronto"],[71,"2026-06-27T21:00Z","Panama","Angleterre","Gr. L","New York/New Jersey"],[72,"2026-06-27T21:00Z","Croatie","Ghana","Gr. L","Philadelphia"],[73,"2026-06-28T19:00Z","Afrique du Sud","Canada","16es","Los Angeles"],[74,"2026-06-29T20:30Z","Allemagne","Paraguay","16es","Boston"],[75,"2026-06-30T01:00Z","Pays-Bas","Maroc","16es","Monterrey"],[76,"2026-06-29T17:00Z","Brésil","Japon","16es","Houston"],[77,"2026-06-30T21:00Z","France","Suède","16es","New York/New Jersey"],[78,"2026-06-30T17:00Z","Côte d'Ivoire","Norvège","16es","Dallas"],[79,"2026-07-01T01:00Z","Mexique","Équateur","16es","Mexico City"],[80,"2026-07-01T16:00Z","Angleterre","RD Congo","16es","Atlanta"],[81,"2026-07-02T00:00Z","États-Unis","Bosnie-Herz.","16es","San Francisco Bay Area"],[82,"2026-07-01T20:00Z","Belgique","Sénégal","16es","Seattle"],[83,"2026-07-02T23:00Z","Portugal","Croatie","16es","Toronto"],[84,"2026-07-02T19:00Z","Espagne","Autriche","16es","Los Angeles"],[85,"2026-07-03T03:00Z","Suisse","Algérie","16es","Vancouver"],[86,"2026-07-03T22:00Z","Argentine","Cap-Vert","16es","Miami"],[87,"2026-07-04T01:30Z","Colombie","Ghana","16es","Kansas City"],[88,"2026-07-03T18:00Z","Australie","Égypte","16es","Dallas"],[89,"2026-07-04T21:00Z","Vainq. M74","Vainq. M77","8es","Philadelphia"],[90,"2026-07-04T17:00Z","Vainq. M73","Vainq. M75","8es","Houston"],[91,"2026-07-05T20:00Z","Vainq. M76","Vainq. M78","8es","New York/New Jersey"],[92,"2026-07-06T00:00Z","Vainq. M79","Vainq. M80","8es","Mexico City"],[93,"2026-07-06T19:00Z","Vainq. M83","Vainq. M84","8es","Dallas"],[94,"2026-07-07T00:00Z","Vainq. M81","Vainq. M82","8es","Seattle"],[95,"2026-07-07T16:00Z","Vainq. M86","Vainq. M88","8es","Atlanta"],[96,"2026-07-07T20:00Z","Vainq. M85","Vainq. M87","8es","Vancouver"],[97,"2026-07-09T20:00Z","Vainq. M89","Vainq. M90","Quart","Boston"],[98,"2026-07-10T19:00Z","Vainq. M93","Vainq. M94","Quart","Los Angeles"],[99,"2026-07-11T21:00Z","Vainq. M91","Vainq. M92","Quart","Miami"],[100,"2026-07-12T01:00Z","Vainq. M95","Vainq. M96","Quart","Kansas City"],[101,"2026-07-14T19:00Z","Vainq. M97","Vainq. M98","Demie","Dallas"],[102,"2026-07-15T19:00Z","Vainq. M99","Vainq. M100","Demie","Atlanta"],[103,"2026-07-18T21:00Z","Perd. M101","Perd. M102","3e place","Miami"],[104,"2026-07-19T19:00Z","Vainq. M101","Vainq. M102","Finale","New York/New Jersey"]];
+const MATCHS: Match[] = [[1,"2026-06-11T19:00Z","Mexique","Afrique du Sud","Gr. A","Mexico City"],[2,"2026-06-12T02:00Z","Corée du Sud","Tchéquie","Gr. A","Guadalajara"],[3,"2026-06-18T16:00Z","Tchéquie","Afrique du Sud","Gr. A","Atlanta"],[4,"2026-06-19T01:00Z","Mexique","Corée du Sud","Gr. A","Guadalajara"],[5,"2026-06-25T01:00Z","Tchéquie","Mexique","Gr. A","Mexico City"],[6,"2026-06-25T01:00Z","Afrique du Sud","Corée du Sud","Gr. A","Monterrey"],[7,"2026-06-12T19:00Z","Canada","Bosnie-Herz.","Gr. B","Toronto"],[8,"2026-06-13T19:00Z","Qatar","Suisse","Gr. B","San Francisco Bay Area"],[9,"2026-06-18T19:00Z","Suisse","Bosnie-Herz.","Gr. B","Los Angeles"],[10,"2026-06-18T22:00Z","Canada","Qatar","Gr. B","Vancouver"],[11,"2026-06-24T19:00Z","Suisse","Canada","Gr. B","Vancouver"],[12,"2026-06-24T19:00Z","Bosnie-Herz.","Qatar","Gr. B","Seattle"],[13,"2026-06-13T22:00Z","Brésil","Maroc","Gr. C","New York/New Jersey"],[14,"2026-06-14T01:00Z","Haïti","Écosse","Gr. C","Boston"],[15,"2026-06-19T22:00Z","Écosse","Maroc","Gr. C","Boston"],[16,"2026-06-20T00:30Z","Brésil","Haïti","Gr. C","Philadelphia"],[17,"2026-06-24T22:00Z","Écosse","Brésil","Gr. C","Miami"],[18,"2026-06-24T22:00Z","Maroc","Haïti","Gr. C","Atlanta"],[19,"2026-06-13T01:00Z","États-Unis","Paraguay","Gr. D","Los Angeles"],[20,"2026-06-14T04:00Z","Australie","Turquie","Gr. D","Vancouver"],[21,"2026-06-19T19:00Z","États-Unis","Australie","Gr. D","Seattle"],[22,"2026-06-20T03:00Z","Turquie","Paraguay","Gr. D","San Francisco Bay Area"],[23,"2026-06-26T02:00Z","Turquie","États-Unis","Gr. D","Los Angeles"],[24,"2026-06-26T02:00Z","Paraguay","Australie","Gr. D","San Francisco Bay Area"],[25,"2026-06-14T17:00Z","Allemagne","Curaçao","Gr. E","Houston"],[26,"2026-06-14T23:00Z","Côte d'Ivoire","Équateur","Gr. E","Philadelphia"],[27,"2026-06-20T20:00Z","Allemagne","Côte d'Ivoire","Gr. E","Toronto"],[28,"2026-06-21T00:00Z","Équateur","Curaçao","Gr. E","Kansas City"],[29,"2026-06-25T20:00Z","Curaçao","Côte d'Ivoire","Gr. E","Philadelphia"],[30,"2026-06-25T20:00Z","Équateur","Allemagne","Gr. E","New York/New Jersey"],[31,"2026-06-14T20:00Z","Pays-Bas","Japon","Gr. F","Dallas"],[32,"2026-06-15T02:00Z","Suède","Tunisie","Gr. F","Monterrey"],[33,"2026-06-20T17:00Z","Pays-Bas","Suède","Gr. F","Houston"],[34,"2026-06-21T04:00Z","Tunisie","Japon","Gr. F","Monterrey"],[35,"2026-06-25T23:00Z","Japon","Suède","Gr. F","Dallas"],[36,"2026-06-25T23:00Z","Tunisie","Pays-Bas","Gr. F","Kansas City"],[37,"2026-06-15T19:00Z","Belgique","Égypte","Gr. G","Seattle"],[38,"2026-06-16T01:00Z","Iran","Nlle-Zélande","Gr. G","Los Angeles"],[39,"2026-06-21T19:00Z","Belgique","Iran","Gr. G","Los Angeles"],[40,"2026-06-22T01:00Z","Nlle-Zélande","Égypte","Gr. G","Vancouver"],[41,"2026-06-27T03:00Z","Égypte","Iran","Gr. G","Seattle"],[42,"2026-06-27T03:00Z","Nlle-Zélande","Belgique","Gr. G","Vancouver"],[43,"2026-06-15T16:00Z","Espagne","Cap-Vert","Gr. H","Atlanta"],[44,"2026-06-15T22:00Z","Arabie saoudite","Uruguay","Gr. H","Miami"],[45,"2026-06-21T16:00Z","Espagne","Arabie saoudite","Gr. H","Atlanta"],[46,"2026-06-21T22:00Z","Uruguay","Cap-Vert","Gr. H","Miami"],[47,"2026-06-27T00:00Z","Cap-Vert","Arabie saoudite","Gr. H","Houston"],[48,"2026-06-27T00:00Z","Uruguay","Espagne","Gr. H","Guadalajara"],[49,"2026-06-16T19:00Z","France","Sénégal","Gr. I","New York/New Jersey"],[50,"2026-06-16T22:00Z","Irak","Norvège","Gr. I","Boston"],[51,"2026-06-22T21:00Z","France","Irak","Gr. I","Philadelphia"],[52,"2026-06-23T00:00Z","Norvège","Sénégal","Gr. I","New York/New Jersey"],[53,"2026-06-26T19:00Z","Norvège","France","Gr. I","Boston"],[54,"2026-06-26T19:00Z","Sénégal","Irak","Gr. I","Toronto"],[55,"2026-06-17T01:00Z","Argentine","Algérie","Gr. J","Kansas City"],[56,"2026-06-17T04:00Z","Autriche","Jordanie","Gr. J","San Francisco Bay Area"],[57,"2026-06-22T17:00Z","Argentine","Autriche","Gr. J","Dallas"],[58,"2026-06-23T03:00Z","Jordanie","Algérie","Gr. J","San Francisco Bay Area"],[59,"2026-06-28T02:00Z","Algérie","Autriche","Gr. J","Kansas City"],[60,"2026-06-28T02:00Z","Jordanie","Argentine","Gr. J","Dallas"],[61,"2026-06-17T17:00Z","Portugal","RD Congo","Gr. K","Houston"],[62,"2026-06-18T02:00Z","Ouzbékistan","Colombie","Gr. K","Mexico City"],[63,"2026-06-23T17:00Z","Portugal","Ouzbékistan","Gr. K","Houston"],[64,"2026-06-24T02:00Z","Colombie","RD Congo","Gr. K","Guadalajara"],[65,"2026-06-27T23:30Z","Colombie","Portugal","Gr. K","Miami"],[66,"2026-06-27T23:30Z","RD Congo","Ouzbékistan","Gr. K","Atlanta"],[67,"2026-06-17T20:00Z","Angleterre","Croatie","Gr. L","Dallas"],[68,"2026-06-17T23:00Z","Ghana","Panama","Gr. L","Toronto"],[69,"2026-06-23T20:00Z","Angleterre","Ghana","Gr. L","Boston"],[70,"2026-06-23T23:00Z","Panama","Croatie","Gr. L","Toronto"],[71,"2026-06-27T21:00Z","Panama","Angleterre","Gr. L","New York/New Jersey"],[72,"2026-06-27T21:00Z","Croatie","Ghana","Gr. L","Philadelphia"],[73,"2026-06-28T19:00Z","Afrique du Sud","Canada","16es","Los Angeles"],[74,"2026-06-29T20:30Z","Allemagne","Paraguay","16es","Boston"],[75,"2026-06-30T01:00Z","Pays-Bas","Maroc","16es","Monterrey"],[76,"2026-06-29T17:00Z","Brésil","Japon","16es","Houston"],[77,"2026-06-30T21:00Z","France","Suède","16es","New York/New Jersey"],[78,"2026-06-30T17:00Z","Côte d'Ivoire","Norvège","16es","Dallas"],[79,"2026-07-01T01:00Z","Mexique","Équateur","16es","Mexico City"],[80,"2026-07-01T16:00Z","Angleterre","RD Congo","16es","Atlanta"],[81,"2026-07-02T00:00Z","États-Unis","Bosnie-Herz.","16es","San Francisco Bay Area"],[82,"2026-07-01T20:00Z","Belgique","Sénégal","16es","Seattle"],[83,"2026-07-02T23:00Z","Portugal","Croatie","16es","Toronto"],[84,"2026-07-02T19:00Z","Espagne","Autriche","16es","Los Angeles"],[85,"2026-07-03T03:00Z","Suisse","Algérie","16es","Vancouver"],[86,"2026-07-03T22:00Z","Argentine","Cap-Vert","16es","Miami"],[87,"2026-07-04T01:30Z","Colombie","Ghana","16es","Kansas City"],[88,"2026-07-03T18:00Z","Australie","Égypte","16es","Dallas"],[89,"2026-07-04T21:00Z","Paraguay","France","8es","Philadelphia"],[90,"2026-07-04T17:00Z","Canada","Maroc","8es","Houston"],[91,"2026-07-05T20:00Z","Brésil","Norvège","8es","New York/New Jersey"],[92,"2026-07-06T00:00Z","Mexique","Angleterre","8es","Mexico City"],[93,"2026-07-06T19:00Z","Portugal","Espagne","8es","Dallas"],[94,"2026-07-07T00:00Z","États-Unis","Belgique","8es","Seattle"],[95,"2026-07-07T16:00Z","Argentine","Égypte","8es","Atlanta"],[96,"2026-07-07T20:00Z","Suisse","Colombie","8es","Vancouver"],[97,"2026-07-09T20:00Z","Vainq. M89","Vainq. M90","Quart","Boston"],[98,"2026-07-10T19:00Z","Vainq. M93","Vainq. M94","Quart","Los Angeles"],[99,"2026-07-11T21:00Z","Vainq. M91","Vainq. M92","Quart","Miami"],[100,"2026-07-12T01:00Z","Vainq. M95","Vainq. M96","Quart","Kansas City"],[101,"2026-07-14T19:00Z","Vainq. M97","Vainq. M98","Demie","Dallas"],[102,"2026-07-15T19:00Z","Vainq. M99","Vainq. M100","Demie","Atlanta"],[103,"2026-07-18T21:00Z","Perd. M101","Perd. M102","3e place","Miami"],[104,"2026-07-19T19:00Z","Vainq. M101","Vainq. M102","Finale","New York/New Jersey"]];
 const RESULTATS_INITIAUX: Record<string, Score> = {"1":[2,0],"2":[2,1],"7":[1,1],"19":[4,1]};
 
 const JOUEURS: Record<Joueur, { nom: string; couleur: string }> = {
@@ -126,8 +126,6 @@ function calculerPoints(prono: Score | undefined, resultat: Score | undefined): 
   if (Math.sign(pa - pb) === Math.sign(ra - rb)) return 1;
   return 0;
 }
-const LIBELLE_PTS: Record<number, string> = { 3: "Exact +3", 2: "Bon écart +2", 1: "Vainqueur +1", 0: "+0" };
-
 const formatHeure = (ms: number): string =>
   new Date(ms).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" });
 const formatJour = (ms: number): string =>
@@ -158,6 +156,47 @@ function phaseInfo(stage: string): { key: string; label: string } {
   }
 }
 
+// Multiplicateur de points par tour : l'enjeu monte vers la finale.
+const COEF: Record<string, number> = { poule: 1, r16: 2, r8: 4, quart: 6, demie: 8, p3: 8, finale: 10 };
+const coefDe = (stage: string): number => COEF[phaseInfo(stage).key] ?? 1;
+
+// Palier de points (sans le "+N"), pour composer le gain multiplié.
+const LIBELLE_TIER: Record<number, string> = { 3: "Exact", 2: "Bon écart", 1: "Vainqueur", 0: "Manqué" };
+
+// Tours de la navigation. La "finale" regroupe la petite finale (p3) et la finale.
+const TOURS: { key: string; court: string; long: string }[] = [
+  { key: "poule", court: "Poules", long: "Phase de groupes" },
+  { key: "r16", court: "16es", long: "16es de finale" },
+  { key: "r8", court: "8es", long: "8es de finale" },
+  { key: "quart", court: "Quarts", long: "Quarts de finale" },
+  { key: "demie", court: "Demies", long: "Demi-finales" },
+  { key: "finale", court: "Finale", long: "Finale" },
+];
+const cleTour = (stage: string): string => {
+  const k = phaseInfo(stage).key;
+  return k === "p3" ? "finale" : k;
+};
+const matchsDuTour = (key: string): Match[] =>
+  MATCHS.filter((m) => cleTour(m[4]) === key).sort((a, b) => horodatageMatch(a) - horodatageMatch(b));
+
+// Équipe non encore connue, ex. "Vainq. M73" / "Perd. M101".
+const estPlaceholder = (nom: string): boolean => /^(Vainq\.|Perd\.) M\d+$/.test(nom);
+
+// Résout récursivement une affiche "Vainq./Perd. Mxx" en nom d'équipe quand le
+// match source a un résultat décisif (pas de nul). Sinon renvoie le placeholder.
+function resoudreEquipe(nom: string, resultats: EtatPartage["resultats"]): string {
+  const m = nom.match(/^(Vainq\.|Perd\.) M(\d+)$/);
+  if (!m) return nom;
+  const src = MATCHS.find((x) => x[0] === Number(m[2]));
+  const r = resultats[Number(m[2])];
+  if (!src || !r || r[0] === r[1]) return nom; // pas joué, ou nul (tirs au but non déductibles)
+  const gagnantEst1 = r[0] > r[1];
+  const brut = m[1].startsWith("Vainq")
+    ? (gagnantEst1 ? src[2] : src[3])
+    : (gagnantEst1 ? src[3] : src[2]);
+  return resoudreEquipe(brut, resultats);
+}
+
 // ---------- composant principal ----------
 export default function Cdm2026() {
   const [pret, setPret] = useState(false);
@@ -170,6 +209,7 @@ export default function Cdm2026() {
   const [onglet, setOnglet] = useState<"matchs" | "stats">("matchs");
   const [afficherPasses, setAfficherPasses] = useState(false);
   const [afficherTout, setAfficherTout] = useState(false);
+  const [tourSelectionne, setTourSelectionne] = useState<string | null>(null);
   const [toast, setToast] = useState<string | null>(null);
   const minuteurToast = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -259,10 +299,11 @@ export default function Cdm2026() {
     for (const m of MATCHS) {
       const resultat = resultats[m[0]];
       if (!resultat) continue;
+      const coef = coefDe(m[4]);
       for (const j of IDS_JOUEURS) {
         const pts = calculerPoints(pronos[j][m[0]], resultat);
         if (pts === null) continue;
-        t[j].pts += pts; t[j].joues += 1;
+        t[j].pts += pts * coef; t[j].joues += 1;
         t[j][`n${pts}` as "n0" | "n1" | "n2" | "n3"] += 1;
       }
     }
@@ -291,6 +332,20 @@ export default function Cdm2026() {
     [resultats]
   );
 
+  // Tour en cours = premier tour dont tous les matchs ne sont pas terminés.
+  const tourActuel = useMemo<string>(() => {
+    for (const t of TOURS) {
+      if (matchsDuTour(t.key).some((m) => !resultats[m[0]])) return t.key;
+    }
+    return "finale";
+  }, [resultats]);
+
+  // Vue poules : uniquement les jours de phase de groupes (le knockout a sa propre vue par tour).
+  const groupesPoule = useMemo<GroupeJour[]>(
+    () => groupes.filter((g) => phaseInfo(g.matchs[0][4]).key === "poule"),
+    [groupes]
+  );
+
   // ---------- rendu ----------
   if (!pret) {
     return (<div className="wc-root"><Style />
@@ -299,6 +354,7 @@ export default function Cdm2026() {
   }
 
   const meneur: Joueur | null = totaux.gabin.pts === totaux.lea.pts ? null : totaux.gabin.pts > totaux.lea.pts ? "gabin" : "lea";
+  const tour = tourSelectionne ?? tourActuel; // tour affiché (suit le tour en cours tant que l'utilisateur ne navigue pas)
 
   return (
     <div className="wc-root"><Style />
@@ -343,28 +399,45 @@ export default function Cdm2026() {
               </div>
             ))}
           </section>
-          {groupes.some((g) => g.passe) && (
-            <button className="wc-toggle" onClick={() => setAfficherPasses((v) => !v)}>
-              {afficherPasses ? "Masquer les matchs passés" : `Matchs passés (${groupes.filter((g) => g.passe).reduce((s, g) => s + g.matchs.length, 0)})`}
-            </button>
-          )}
-          {groupes.filter((g) => (g.passe ? afficherPasses : g.lointain ? afficherTout : true)).map((g) => (
-            <section key={g.cle} className="wc-daygroup">
-              <h2 className="wc-day">
-                {g.cle === cleJour(maintenant) ? "Aujourd'hui · " : ""}{g.libelle}
-                {g.phase && <span className={"wc-dayphase ph-" + g.phase.key}>{g.phase.label}</span>}
-              </h2>
-              {g.matchs.map((m) => (
-                <CarteMatch key={m[0]} match={m} maintenant={maintenant}
-                  pronos={pronos} resultats={resultats}
-                  brouillons={brouillons} setBrouillons={setBrouillons} enregistrerProno={enregistrerProno}
-                  brouillonsResultat={brouillonsResultat} setBrouillonsResultat={setBrouillonsResultat}
-                  editionResultat={editionResultat} setEditionResultat={setEditionResultat} enregistrerResultat={enregistrerResultat} />
+          <nav className="wc-rounds" aria-label="Navigation par tour">
+            {TOURS.map((t) => (
+              <button key={t.key}
+                className={"wc-round-pill" + (tour === t.key ? " on" : "") + (tourActuel === t.key ? " now" : "")}
+                onClick={() => setTourSelectionne(t.key)}>
+                {t.court}
+              </button>
+            ))}
+          </nav>
+
+          {tour === "poule" ? (
+            <>
+              {groupesPoule.some((g) => g.passe) && (
+                <button className="wc-toggle" onClick={() => setAfficherPasses((v) => !v)}>
+                  {afficherPasses ? "Masquer les matchs passés" : `Matchs passés (${groupesPoule.filter((g) => g.passe).reduce((s, g) => s + g.matchs.length, 0)})`}
+                </button>
+              )}
+              {groupesPoule.filter((g) => (g.passe ? afficherPasses : g.lointain ? afficherTout : true)).map((g) => (
+                <section key={g.cle} className="wc-daygroup">
+                  <h2 className="wc-day">{g.cle === cleJour(maintenant) ? "Aujourd'hui · " : ""}{g.libelle}</h2>
+                  {g.matchs.map((m) => (
+                    <CarteMatch key={m[0]} match={m} maintenant={maintenant}
+                      pronos={pronos} resultats={resultats}
+                      brouillons={brouillons} setBrouillons={setBrouillons} enregistrerProno={enregistrerProno}
+                      brouillonsResultat={brouillonsResultat} setBrouillonsResultat={setBrouillonsResultat}
+                      editionResultat={editionResultat} setEditionResultat={setEditionResultat} enregistrerResultat={enregistrerResultat} />
+                  ))}
+                </section>
               ))}
-            </section>
-          ))}
-          {!afficherTout && groupes.some((g) => g.lointain) && (
-            <button className="wc-toggle" onClick={() => setAfficherTout(true)}>Afficher tout le calendrier (jusqu'à la finale du 19 juillet)</button>
+              {!afficherTout && groupesPoule.some((g) => g.lointain) && (
+                <button className="wc-toggle" onClick={() => setAfficherTout(true)}>Afficher tout le calendrier (jusqu'à la finale du 19 juillet)</button>
+              )}
+            </>
+          ) : (
+            <VueTour tourKey={tour} maintenant={maintenant}
+              pronos={pronos} resultats={resultats}
+              brouillons={brouillons} setBrouillons={setBrouillons} enregistrerProno={enregistrerProno}
+              brouillonsResultat={brouillonsResultat} setBrouillonsResultat={setBrouillonsResultat}
+              editionResultat={editionResultat} setEditionResultat={setEditionResultat} enregistrerResultat={enregistrerResultat} />
           )}
         </main>
       )}
@@ -390,18 +463,19 @@ export default function Cdm2026() {
           {journalTermines.length === 0 && <p className="wc-empty">Aucun match terminé avec un prono pour l'instant, ça commence ce soir.</p>}
           {journalTermines.map((m) => {
             const resultat = resultats[m[0]]!;
+            const coef = coefDe(m[4]);
             return (
               <div className="wc-logrow" key={m[0]}>
                 <div className="wc-logmatch">
-                  <span>{m[2]} <b>{resultat[0]}–{resultat[1]}</b> {m[3]}</span>
-                  <small>{m[4]} · {formatJour(horodatageMatch(m))}</small>
+                  <span>{resoudreEquipe(m[2], resultats)} <b>{resultat[0]}–{resultat[1]}</b> {resoudreEquipe(m[3], resultats)}</span>
+                  <small>{m[4]}{coef > 1 ? ` ×${coef}` : ""} · {formatJour(horodatageMatch(m))}</small>
                 </div>
                 <div className="wc-logpts">
                   {IDS_JOUEURS.map((j) => {
                     const pts = calculerPoints(pronos[j][m[0]], resultat);
                     return (
                       <span key={j} className={"wc-chip pt" + (pts ?? "x")} style={styleCouleur(JOUEURS[j].couleur)}>
-                        {JOUEURS[j].nom[0]} · {pronos[j][m[0]] ? pronos[j][m[0]].join("–") : "—"} · {pts === null ? "0" : "+" + pts}
+                        {JOUEURS[j].nom[0]} · {pronos[j][m[0]] ? pronos[j][m[0]].join("–") : "—"} · {pts === null ? "0" : "+" + pts * coef}
                       </span>
                     );
                   })}
@@ -413,7 +487,7 @@ export default function Cdm2026() {
       )}
 
       {toast && <div className="wc-toast" role="status">{toast}</div>}
-      <footer className="wc-foot">Barème : exact +3 · écart +2 · vainqueur +1 · verrouillage au coup d'envoi (heure de Paris)</footer>
+      <footer className="wc-foot">Barème : exact +3 · écart +2 · vainqueur +1, ×coefficient du tour (×2 en 16es → ×10 en finale) · verrouillage au coup d'envoi (heure de Paris)</footer>
     </div>
   );
 }
@@ -436,6 +510,9 @@ interface ProprietesCarteMatch {
 
 function CarteMatch({ match, maintenant, pronos, resultats, brouillons, setBrouillons, enregistrerProno, brouillonsResultat, setBrouillonsResultat, editionResultat, setEditionResultat, enregistrerResultat }: ProprietesCarteMatch) {
   const [id, , equipe1, equipe2, phase, ville] = match;
+  const coef = coefDe(phase);
+  const eq1 = resoudreEquipe(equipe1, resultats);
+  const eq2 = resoudreEquipe(equipe2, resultats);
   const coupEnvoi = horodatageMatch(match);
   const verrouille = maintenant >= coupEnvoi;
   const probablementFini = maintenant > coupEnvoi + MATCH_TERMINE_MS;
@@ -451,10 +528,11 @@ function CarteMatch({ match, maintenant, pronos, resultats, brouillons, setBroui
   });
 
   return (
-    <article className={"wc-card" + (enDirect ? " live" : "")}>
+    <article className={"wc-card" + (enDirect ? " live" : "") + (coef > 1 ? " ko" : "")}>
       <div className="wc-meta">
         <span className="wc-time">{formatHeure(coupEnvoi)}</span>
         <span className={"wc-stage ph-" + phaseInfo(phase).key}>{phase}</span>
+        {coef > 1 && <span className="wc-coef">×{coef}</span>}
         <span className="wc-city">{ville}</span>
         {enDirect && <span className="wc-live">● en cours</span>}
         {verrouille && !enDirect && !resultat && <span className="wc-lock">terminé ?</span>}
@@ -462,7 +540,7 @@ function CarteMatch({ match, maintenant, pronos, resultats, brouillons, setBroui
       </div>
 
       <div className="wc-teams">
-        <span className="t1">{equipe1}</span>
+        <span className={"t1" + (estPlaceholder(eq1) ? " wc-tbd" : "")}>{eq1}</span>
         <span className="wc-res">
           {resultat ? `${resultat[0]} – ${resultat[1]}` : verrouille ? "—" : "vs"}
           {verrouille && (
@@ -470,15 +548,15 @@ function CarteMatch({ match, maintenant, pronos, resultats, brouillons, setBroui
               onClick={() => setEditionResultat((e) => ({ ...e, [id]: !e[id] }))}>✎</button>
           )}
         </span>
-        <span className="t2">{equipe2}</span>
+        <span className={"t2" + (estPlaceholder(eq2) ? " wc-tbd" : "")}>{eq2}</span>
       </div>
 
       {enEdition && (
         <div className="wc-resentry">
           <span>Score final :</span>
-          <input inputMode="numeric" value={brouillonRes[0]} onChange={(e) => setBrouillonRes(0, e.target.value)} aria-label={`Buts ${equipe1}`} />
+          <input inputMode="numeric" value={brouillonRes[0]} onChange={(e) => setBrouillonRes(0, e.target.value)} aria-label={`Buts ${eq1}`} />
           <span>–</span>
-          <input inputMode="numeric" value={brouillonRes[1]} onChange={(e) => setBrouillonRes(1, e.target.value)} aria-label={`Buts ${equipe2}`} />
+          <input inputMode="numeric" value={brouillonRes[1]} onChange={(e) => setBrouillonRes(1, e.target.value)} aria-label={`Buts ${eq2}`} />
           <button className="wc-ok" disabled={!scoreValide(brouillonRes[0]) || !scoreValide(brouillonRes[1])} onClick={() => enregistrerResultat(id)}>OK</button>
         </div>
       )}
@@ -504,20 +582,70 @@ function CarteMatch({ match, maintenant, pronos, resultats, brouillons, setBroui
               ) : (
                 <span className="wc-betinputs">
                   <input inputMode="numeric" placeholder="·" value={saisie ? saisie[0] : prono ? prono[0] : ""}
-                    onChange={(e) => setSaisie(0, e.target.value)} aria-label={`Prono de ${JOUEURS[j].nom}, buts ${equipe1}`} />
+                    onChange={(e) => setSaisie(0, e.target.value)} aria-label={`Prono de ${JOUEURS[j].nom}, buts ${eq1}`} />
                   <span>–</span>
                   <input inputMode="numeric" placeholder="·" value={saisie ? saisie[1] : prono ? prono[1] : ""}
-                    onChange={(e) => setSaisie(1, e.target.value)} aria-label={`Prono de ${JOUEURS[j].nom}, buts ${equipe2}`} />
+                    onChange={(e) => setSaisie(1, e.target.value)} aria-label={`Prono de ${JOUEURS[j].nom}, buts ${eq2}`} />
                   {pret && <button className="wc-ok" onClick={() => enregistrerProno(j, id)}>OK</button>}
                   {prono && !pret && <span className="wc-saved">✓</span>}
                 </span>
               )}
-              {pts !== null && <span className={"wc-chip pt" + pts}>{LIBELLE_PTS[pts]}</span>}
+              {pts !== null && <span className={"wc-chip pt" + pts}>{pts > 0 ? `${LIBELLE_TIER[pts]} +${pts * coef}` : "+0"}</span>}
             </div>
           );
         })}
       </div>
     </article>
+  );
+}
+
+// ---------- vue d'un tour à élimination (tous les matchs du tour ensemble) ----------
+interface VueTourProps extends Omit<ProprietesCarteMatch, "match"> {
+  tourKey: string;
+}
+
+function VueTour({ tourKey, ...reste }: VueTourProps) {
+  const { pronos, resultats } = reste;
+  const info = TOURS.find((t) => t.key === tourKey);
+  const matchs = matchsDuTour(tourKey);
+  const coefUniforme = matchs.every((m) => coefDe(m[4]) === coefDe(matchs[0][4]));
+  const coef = matchs.length ? coefDe(matchs[0][4]) : 1;
+  const joues = matchs.filter((m) => resultats[m[0]]).length;
+  const duel = IDS_JOUEURS.map((j) => ({
+    j,
+    pts: matchs.reduce((s, m) => {
+      const r = resultats[m[0]];
+      if (!r) return s;
+      const p = calculerPoints(pronos[j][m[0]], r);
+      return p === null ? s : s + p * coefDe(m[4]);
+    }, 0),
+  }));
+
+  return (
+    <section className="wc-round">
+      <header className={"wc-round-head ph-" + tourKey}>
+        <div className="wc-round-top">
+          <span className="wc-round-name">{info?.long}</span>
+          {coefUniforme && <span className="wc-round-coef">×{coef}</span>}
+        </div>
+        <div className="wc-round-stake">
+          {joues}/{matchs.length} joué{joues > 1 ? "s" : ""}
+          {coefUniforme && <> · un score exact rapporte <b>+{3 * coef}</b> pts</>}
+        </div>
+        <div className="wc-round-duel">
+          {duel.map((d) => (
+            <span key={d.j} className="wc-round-duel-p" style={styleCouleur(JOUEURS[d.j].couleur)}>
+              <b>{JOUEURS[d.j].nom}</b> {d.pts} pts
+            </span>
+          ))}
+        </div>
+      </header>
+      <div className="wc-daygroup">
+        {matchs.map((m) => (
+          <CarteMatch key={m[0]} match={m} {...reste} />
+        ))}
+      </div>
+    </section>
   );
 }
 
@@ -604,6 +732,39 @@ function Style() {
   .wc-dayphase.ph-quart{background:rgba(255,196,0,.12)}
   .wc-dayphase.ph-finale{background:var(--amber); color:#15301F; border-color:transparent}
   .wc-dayphase.ph-p3{border-color:rgba(255,255,255,.3); color:var(--chalk)}
+
+  /* ---- navigation par tour ---- */
+  .wc-rounds{display:flex; gap:6px; overflow-x:auto; padding:2px 0 12px; margin:0 -2px;
+    scrollbar-width:none; -webkit-overflow-scrolling:touch}
+  .wc-rounds::-webkit-scrollbar{display:none}
+  .wc-round-pill{flex:0 0 auto; padding:7px 14px; border-radius:999px; border:1px solid var(--line);
+    font-size:12.5px; font-weight:800; letter-spacing:.06em; color:var(--muted); white-space:nowrap; transition:none}
+  .wc-round-pill.now:not(.on){border-color:rgba(255,196,0,.45); color:var(--chalk)}
+  .wc-round-pill.on{background:var(--amber); color:#15301F; border-color:transparent}
+
+  /* ---- en-tête d'un tour à élimination (enjeu croissant) ---- */
+  .wc-round{margin-top:2px}
+  .wc-round-head{border:1px solid var(--line); border-radius:16px; padding:15px 17px; margin-bottom:14px;
+    background:linear-gradient(160deg, rgba(255,196,0,.05), rgba(15,58,43,.2))}
+  .wc-round-head.ph-r16{background:linear-gradient(160deg, rgba(255,196,0,.08), rgba(15,58,43,.25))}
+  .wc-round-head.ph-r8{background:linear-gradient(160deg, rgba(255,196,0,.13), rgba(15,58,43,.3)); border-color:rgba(255,196,0,.28)}
+  .wc-round-head.ph-quart{background:linear-gradient(160deg, rgba(255,196,0,.18), rgba(15,58,43,.3)); border-color:rgba(255,196,0,.38)}
+  .wc-round-head.ph-demie{background:linear-gradient(160deg, rgba(255,196,0,.24), rgba(15,58,43,.35)); border-color:rgba(255,196,0,.5)}
+  .wc-round-head.ph-finale{background:linear-gradient(160deg, rgba(255,196,0,.34), rgba(15,58,43,.4)); border-color:var(--amber)}
+  .wc-round-top{display:flex; align-items:baseline; justify-content:space-between; gap:12px}
+  .wc-round-name{font-family:inherit; font-size:19px; font-weight:900; letter-spacing:.01em; color:var(--chalk)}
+  .wc-round-coef{font-size:26px; font-weight:900; color:var(--amber); font-variant-numeric:tabular-nums; text-shadow:0 0 20px rgba(255,196,0,.3)}
+  .wc-round-stake{margin-top:5px; font-size:12px; color:var(--muted)}
+  .wc-round-stake b{color:var(--amber); font-variant-numeric:tabular-nums}
+  .wc-round-duel{display:flex; gap:16px; margin-top:11px; flex-wrap:wrap}
+  .wc-round-duel-p{font-size:13.5px; color:var(--chalk); font-variant-numeric:tabular-nums}
+  .wc-round-duel-p b{color:var(--pc); letter-spacing:.08em; text-transform:uppercase; font-size:11.5px; font-weight:800; margin-right:5px}
+
+  /* coefficient sur la carte + équipe non résolue */
+  .wc-coef{border:1px solid rgba(255,196,0,.45); color:var(--amber); border-radius:5px; padding:1px 6px;
+    font-weight:800; letter-spacing:.04em}
+  .wc-card.ko{border-color:rgba(255,196,0,.22)}
+  .wc-tbd{color:var(--muted); font-style:italic; font-weight:600}
   .wc-city{overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:40%}
   .wc-live{color:var(--amber); font-weight:700; margin-left:auto}
   .wc-lock{margin-left:auto} .wc-lock.dim{opacity:.7}
