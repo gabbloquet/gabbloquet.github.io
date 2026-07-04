@@ -605,9 +605,17 @@ interface VueTourProps extends Omit<ProprietesCarteMatch, "match"> {
 }
 
 function VueTour({ tourKey, ...reste }: VueTourProps) {
-  const { pronos, resultats } = reste;
+  const { pronos, resultats, maintenant } = reste;
   const info = TOURS.find((t) => t.key === tourKey);
   const matchs = matchsDuTour(tourKey);
+  // Sous-groupement par jour (matchs déjà triés par horodatage).
+  const parJour: { cle: string; ms: number; matchs: Match[] }[] = [];
+  const idxJour = new Map<string, number>();
+  for (const m of matchs) {
+    const k = cleJour(horodatageMatch(m));
+    if (!idxJour.has(k)) { idxJour.set(k, parJour.length); parJour.push({ cle: k, ms: horodatageMatch(m), matchs: [] }); }
+    parJour[idxJour.get(k)!].matchs.push(m);
+  }
   const coefUniforme = matchs.every((m) => coefDe(m[4]) === coefDe(matchs[0][4]));
   const coef = matchs.length ? coefDe(matchs[0][4]) : 1;
   const joues = matchs.filter((m) => resultats[m[0]]).length;
@@ -640,11 +648,16 @@ function VueTour({ tourKey, ...reste }: VueTourProps) {
           ))}
         </div>
       </header>
-      <div className="wc-daygroup">
-        {matchs.map((m) => (
-          <CarteMatch key={m[0]} match={m} {...reste} />
-        ))}
-      </div>
+      {parJour.map((jour, i) => (
+        <div key={jour.cle}>
+          <h3 className={"wc-day wc-roundday" + (i === 0 ? " first" : "")}>{jour.cle === cleJour(maintenant) ? "Aujourd'hui · " : ""}{formatJour(jour.ms)}</h3>
+          <div className="wc-daygroup">
+            {jour.matchs.map((m) => (
+              <CarteMatch key={m[0]} match={m} {...reste} />
+            ))}
+          </div>
+        </div>
+      ))}
     </section>
   );
 }
@@ -759,6 +772,7 @@ function Style() {
   .wc-round-duel{display:flex; gap:16px; margin-top:11px; flex-wrap:wrap}
   .wc-round-duel-p{font-size:13.5px; color:var(--chalk); font-variant-numeric:tabular-nums}
   .wc-round-duel-p b{color:var(--pc); letter-spacing:.08em; text-transform:uppercase; font-size:11.5px; font-weight:800; margin-right:5px}
+  .wc-roundday.first{margin-top:6px}
 
   /* coefficient sur la carte + équipe non résolue */
   .wc-coef{border:1px solid rgba(255,196,0,.45); color:var(--amber); border-radius:5px; padding:1px 6px;
