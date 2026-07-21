@@ -19,6 +19,12 @@ const testimonials: Testimonial[] = [
         meta: '// via linkedin · client'
     },
     {
+        quote: 'J\'ai eu le plaisir de travailler avec Gabin dans un contexte particulièrement exigeant, où il a su apporter bien plus que son expertise technique. Sa capacité à prendre de la hauteur sur les sujets d\'architecture, à structurer les réflexions et à accompagner les équipes dans le cadrage des projets a été un véritable atout. Toujours force de proposition, il a su conjuguer expertise, pragmatisme et pédagogie pour faire avancer les sujets dans un environnement complexe. Au-delà de ses compétences, j\'ai particulièrement apprécié son professionnalisme, son implication et la qualité des échanges que nous avons eus tout au long de notre collaboration.',
+        author: 'Mélanie Kieffer',
+        role: 'Global Product Manager, Val Solutions',
+        meta: '// en privé'
+    },
+    {
         quote: 'Il possède une forte expertise technique qui fait de lui un repère pour toute l\'équipe (produit, design, tech). Il sait prendre en main des sujets complexes, challenger le business mais aussi faire en sorte que l\'architecture d\'un produit soit adaptée à son utilisation. Sur l\'aspect humain, il fédère et rassemble par l\'exemple.',
         author: 'Antoine Deloy',
         role: 'Senior Software Engineer · Tech Lead',
