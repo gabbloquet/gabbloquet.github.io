@@ -9,7 +9,7 @@ const Resume = () => {
       title: "Chief Technical Officer",
       company: "LEGIPILOT",
       location: "Remote",
-      period: "Juin 2025 - Aujourd'hui",
+      period: "Juin 2025 - Mars 2026",
       description: "CTO as a Service pour cette plateforme d'assistance juridique intelligente destinée aux RH et dirigeants de TPE/PME. J'ai développé entièrement le MVP puis structuré l'équipe technique.",
       achievements: [
         "Développement du MVP : Conception et implémentation de la plateforme, de l'architecture au déploiement.",

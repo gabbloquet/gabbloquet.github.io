@@ -35,7 +35,7 @@ const caseStudies: CaseStudy[] = [
         company: 'Legipilot',
         tagline: 'Assistance juridique intelligente pour RH et dirigeants de TPE/PME',
         role: 'CTO fractionné',
-        period: '2025 → aujourd\'hui',
+        period: '2025 → 2026',
         problem:
             'Les RH et dirigeants de TPE/PME n\'ont ni juriste interne ni temps à y consacrer : l\'accès au droit doit devenir simple, fiable et rapide.',
         action:
