@@ -7,10 +7,10 @@ const News = () => (
 
             <div className="max-w-3xl space-y-6">
                 <p className="text-lg text-muted leading-relaxed">
-                    Des produits qui tiennent en production : c'est ce que j'apporte, en
+                    Des fonctionnalités IA qui tiennent en production : c'est ce que j'apporte, en
                     alliant une exigence forte d'<strong className="font-medium text-ink">architecture
-                    logicielle</strong> (Java, DDD) à l'<strong className="font-medium text-ink">orchestration
-                    IA</strong>.
+                    logicielle</strong> (Java, DDD) à l'<strong className="font-medium text-ink">IA en
+                    production</strong> (RAG, agents, evals).
                 </p>
 
                 <p className="text-muted leading-relaxed">
@@ -20,8 +20,9 @@ const News = () => (
                 </p>
 
                 <p className="text-muted leading-relaxed">
-                    Je tire l'IA vers la valeur réelle plutôt que la démo, et je pousse les équipes
-                    vers l'autonomie technique pour que la qualité reste après mon départ.
+                    Je tire l'IA vers la valeur réelle plutôt que la démo, et je fais monter les
+                    équipes en <strong className="font-medium text-ink">développement agentique</strong>,
+                    cadré par des specs et des tests, pour que la qualité reste après mon départ.
                 </p>
             </div>
         </div>
