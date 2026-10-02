@@ -7,7 +7,7 @@ const Contact = () => (
             <SectionHeader
                 eyebrow="// contact"
                 title="Travaillons ensemble"
-                lede="Un produit SaaS à construire, un système IA à amener en production, besoin d'un CTO ? Parlons-en."
+                lede="Des fonctionnalités IA à construire, une équipe à faire monter en développement agentique ? Parlons-en."
             />
 
             <div className="flex flex-col sm:flex-row sm:items-center gap-4 print:hidden">
@@ -49,12 +49,7 @@ const Contact = () => (
                 </div>
                 <div>
                     <dt className="font-mono text-xs text-muted mb-2">localisation</dt>
-                    <dd className="text-ink">
-                        {LOCATION}
-                        <span className="block text-sm text-muted mt-1">
-                            Basé dans le sud de la France
-                        </span>
-                    </dd>
+                    <dd className="text-ink">{LOCATION}</dd>
                 </div>
             </dl>
         </div>

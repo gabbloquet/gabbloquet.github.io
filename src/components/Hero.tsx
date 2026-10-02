@@ -13,7 +13,7 @@ const Hero = () => {
                 <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
                     <div className="lg:col-span-8">
                         <p className="font-mono text-sm text-accent mb-6">
-                            // disponible · remote · france entière
+                            // disponible · valence (26)
                         </p>
 
                         <h1 className="font-display text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-ink">
@@ -21,20 +21,19 @@ const Hero = () => {
                         </h1>
 
                         <h2 className="font-display text-xl md:text-2xl font-medium text-ink mt-5">
-                            CTO & Architecte : produits SaaS augmentés par l'IA
+                            Lead AI Engineer · CTO
                         </h2>
 
                         <p className="text-lg font-medium text-ink leading-relaxed mt-4 max-w-2xl">
-                            Je conçois des systèmes IA <span className="text-accent">fiables</span>,
-                            et je garantis qu'ils <span className="text-accent">tiennent en production</span>.
+                            Des fonctionnalités IA qui <span className="text-accent">tiennent en production</span>.
                         </p>
 
                         <p className="text-lg text-muted leading-relaxed mt-6 max-w-2xl">
-                            J'amène vos produits SaaS et vos systèmes IA de l'expérimentation à une
-                            production fiable, scalable et maîtrisée en coûts ; y compris quand vos
-                            données sont sensibles. J'allie une exigence forte d'architecture
-                            logicielle (DDD, qualité, systèmes qui durent) à l'orchestration de
-                            systèmes IA en production. Remote, async-first.
+                            Je construis les fonctionnalités IA de votre produit, et je fais monter
+                            l'équipe en développement agentique. J'ai construit seul Justiana, un SaaS
+                            IA, jusqu'à 41 clients payants : RAG avec citations, plusieurs modèles avec
+                            routage par cas d'usage, benchmarks et LLM as a judge avant chaque
+                            changement de modèle.
                         </p>
 
                         <div className="flex flex-col sm:flex-row gap-4 mt-10 print:hidden">
@@ -54,7 +53,11 @@ const Hero = () => {
                             </button>
                         </div>
 
-                        <div className="flex items-center gap-5 mt-12 print:hidden">
+                        <p className="font-mono text-xs text-muted mt-8">
+                            // références : decathlon · leroy merlin · adeo · exotec
+                        </p>
+
+                        <div className="flex items-center gap-5 mt-10 print:hidden">
                             <a
                                 href={GITHUB_URL}
                                 target="_blank"
