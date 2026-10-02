@@ -6,9 +6,25 @@ const Resume = () => {
   };
   const experiences = [
     {
+      title: "Cofondateur & CTPO",
+      company: "JUSTIANA",
+      location: "Valence (26)",
+      period: "Novembre 2024 - Aujourd'hui",
+      description: "Je suis en charge de la stratégie produit, de l'expérience utilisateur et du développement technologique de notre solution SaaS IA dédiée aux élus de CSE, que j'ai construite seul côté tech jusqu'à 41 clients payants. Mes missions principales sont :",
+      achievements: [
+        "Vision & Stratégie Produit : Définir et piloter la roadmap produit en adéquation avec les besoins des utilisateurs et les tendances du marché.",
+        "Expérience Utilisateur (UX/UI) : Concevoir une interface intuitive et efficace pour améliorer l'engagement et la satisfaction des clients.",
+        "Développement & Technologie : Superviser l'architecture technique et assurer la robustesse, la scalabilité et la sécurité de la plateforme.",
+        "IA en production : RAG avec citations, plusieurs modèles avec routage par cas d'usage, benchmarks et LLM as a judge avant chaque changement de modèle.",
+        "Développement agentique au quotidien : Claude Code principalement (aussi Windsurf, Junie), sur tout le cycle (fonctionnalités, tests, montées de version, infra, revues de code et de sécurité), toujours cadré par des specs et des tests.",
+        "Collaboration & Leadership : Travailler en étroite collaboration avec les élus de CSE, le marketing et le business pour assurer une croissance rapide et durable.",
+        "Optimisation & Performance : Mettre en place des processus et outils pour accélérer le développement et améliorer l'efficacité des équipes techniques.",
+      ]
+    },
+    {
       title: "Chief Technical Officer",
       company: "LEGIPILOT",
-      location: "Remote",
+      location: "Lille · Remote",
       period: "Juin 2025 - Mars 2026",
       description: "CTO as a Service pour cette plateforme d'assistance juridique intelligente destinée aux RH et dirigeants de TPE/PME. J'ai développé entièrement le MVP puis structuré l'équipe technique.",
       achievements: [
@@ -17,20 +33,7 @@ const Resume = () => {
         "Architecture & Stratégie technique : Définition des choix technologiques, patterns d'architecture et roadmap technique.",
         "Code Reviews & Qualité : Mise en place des standards de qualité, revues de code systématiques et bonnes pratiques craft.",
         "Développement des briques critiques : Implémentation des fonctionnalités stratégiques et complexes de la plateforme.",
-      ]
-    },
-    {
-      title: "Cofondateur & CTPO",
-      company: "JUSTIANA",
-      location: "Remote",
-      period: "Novembre 2024 - Aujourd'hui",
-      description: "Je suis en charge de la stratégie produit, de l'expérience utilisateur et du développement technologique de notre solution SaaS dédiée aux élus de CSE. Mes missions principales sont :",
-      achievements: [
-        "Vision & Stratégie Produit : Définir et piloter la roadmap produit en adéquation avec les besoins des utilisateurs et les tendances du marché.",
-        "Expérience Utilisateur (UX/UI) : Concevoir une interface intuitive et efficace pour améliorer l'engagement et la satisfaction des clients.",
-        "Développement & Technologie : Superviser l'architecture technique et garantir la robustesse, la scalabilité et la sécurité de la plateforme.",
-        "Collaboration & Leadership : Travailler en étroite collaboration avec les élus de CSE, le marketing et le business pour assurer une croissance rapide et durable.",
-        "Optimisation & Performance : Mettre en place des processus et outils pour accélérer le développement et améliorer l'efficacité des équipes techniques.",
+        "Développement agentique : Formation de l'équipe au développement avec Claude Code, toujours cadré par des specs et des tests.",
       ]
     },
     {

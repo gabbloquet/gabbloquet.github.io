@@ -24,10 +24,10 @@ const caseStudies: CaseStudy[] = [
         problem:
             'Les élus de CSE doivent appliquer un droit du travail complexe et mouvant, sans juriste à leurs côtés ni outil pensé pour leur rôle.',
         action:
-            'Cofondé et construit le produit de bout en bout : architecture, UX, développement, et un système d\'assistance juridique en RAG multi-modèle souverain, déployé et exploité sur Kubernetes.',
+            'Cofondé le produit et construit seul toute la partie tech : architecture, UX, développement, et une assistance juridique en RAG avec citations, plusieurs modèles avec routage par cas d\'usage, déployée et exploitée sur Kubernetes.',
         result:
-            'Une plateforme en production réelle : 40 clients CSE actifs, 1000 utilisateurs, 150 mises en production en 1 an, coûts d\'inférence maîtrisés via le routage multi-modèle.',
-        stack: ['SaaS', 'RAG multi-modèle souverain', 'Kubernetes', 'Full-stack', 'UX/UI'],
+            'Une plateforme en production réelle : 41 clients payants, 150 mises en production en 1 an, benchmarks et LLM as a judge avant chaque changement de modèle, coûts d\'inférence maîtrisés par le routage.',
+        stack: ['SaaS', 'RAG avec citations', 'Routage multi-modèle', 'LLM as a judge', 'Kubernetes', 'Claude Code'],
         link: 'https://app.justiana.fr/',
         linkLabel: 'app.justiana.fr'
     },
@@ -41,7 +41,7 @@ const caseStudies: CaseStudy[] = [
         action:
             'Développé entièrement le MVP, de l\'architecture au déploiement, puis structuré l\'équipe technique : standards de qualité, code reviews, roadmap.',
         result:
-            'MVP livré en production en 1 mois, puis équipe technique structurée (3 personnes) pour le faire évoluer.',
+            'MVP livré en production en 1 mois, puis équipe technique structurée (3 personnes) et formée au développement agentique pour le faire évoluer.',
         stack: ['Next.js', 'Java', 'Chat IA', 'IA multi-usages', 'Scaleway', 'Kubernetes', 'Legal Tech'],
         link: 'https://app.legipilot.com/',
         linkLabel: 'app.legipilot.com'
