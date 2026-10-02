@@ -1,8 +1,9 @@
-# Gabin Bloquet — site freelance
+# Gabin Bloquet : site freelance
 
-Site de Gabin Bloquet — **CTO & Architecte, produits SaaS augmentés par l'IA**.
-Un site qui présente l'offre (cadrage IA → build → CTO fractionné), met en avant
-des études de cas et pousse vers la réservation d'un échange.
+Site de Gabin Bloquet, **Lead AI Engineer · CTO** : des fonctionnalités IA qui tiennent
+en production. Un site qui présente l'offre (Lead AI Engineer en mission, accompagnement
+au développement agentique, direction technique fractionnée, audit au forfait), met en
+avant des études de cas et pousse vers la réservation d'un échange.
 
 ![application.png](application.png)
 
@@ -67,11 +68,12 @@ src/
 
 ## Fonctionnalités
 
-- **Offre** — section « Ce que je fais pour vous » : cadrage IA → build →
-  direction technique fractionnée (CTO)
+- **Offre** — section « Ce que je fais pour vous » (Construire · Fiabiliser ·
+  Transmettre) : Lead AI Engineer en mission, accompagnement au développement
+  agentique, direction technique fractionnée, audit au forfait
 - **Études de cas** — format Problème → Ce que j'ai fait → Résultat
-  (Justiana, Decathlon, Legipilot)
-- **Compétences** — combo signature « Architecture + Orchestration IA »,
+  (Justiana, Legipilot, Decathlon)
+- **Compétences** — combo signature « Fonctionnalités IA + Développement agentique »,
   forces en avant et inventaire complet repliable
 - **Témoignages** — recommandations LinkedIn en rotation sobre
 - **Blog** — articles avec recherche et filtres par catégorie
