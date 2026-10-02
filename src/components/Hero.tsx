@@ -30,10 +30,10 @@ const Hero = () => {
 
                         <p className="text-lg text-muted leading-relaxed mt-6 max-w-2xl">
                             Je construis les fonctionnalités IA de votre produit, et je fais monter
-                            l'équipe en développement agentique. J'ai construit seul Justiana, un SaaS
-                            IA, jusqu'à 41 clients payants : RAG avec citations, plusieurs modèles avec
-                            routage par cas d'usage, benchmarks et LLM as a judge avant chaque
-                            changement de modèle.
+                            l'équipe en développement agentique. J'ai construit seul la tech de
+                            Justiana, un SaaS IA, jusqu'à 41 clients payants : RAG avec citations,
+                            plusieurs modèles avec routage par cas d'usage, benchmarks et LLM as a
+                            judge avant chaque changement de modèle.
                         </p>
 
                         <div className="flex flex-col sm:flex-row gap-4 mt-10 print:hidden">
