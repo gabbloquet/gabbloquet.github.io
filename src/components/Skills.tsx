@@ -4,14 +4,19 @@ import SectionHeader from './SectionHeader';
 
 const forces = [
     {
+        title: 'IA en production',
+        detail: 'RAG avec citations, agents, plusieurs modèles avec routage par cas d\'usage, et des evals (benchmarks, LLM as a judge) avant chaque changement de modèle.',
+        stack: ['RAG', 'Agents', 'Evals', 'LLM as a judge', 'Spring AI']
+    },
+    {
+        title: 'Développement agentique',
+        detail: 'Claude Code sur tout le cycle : fonctionnalités, tests, montées de version, infra, revues de code et de sécurité. Toujours cadré par des specs et des tests.',
+        stack: ['Claude Code', 'Windsurf', 'Junie']
+    },
+    {
         title: 'Architecture logicielle',
         detail: 'DDD, architecture hexagonale, CQRS : des systèmes Java/Spring conçus pour durer en production.',
         stack: ['Java 8 → 25', 'Spring', 'DDD', 'CQRS']
-    },
-    {
-        title: 'Orchestration IA',
-        detail: 'RAG, multi-modèle, agents, function calling : de l\'expérimentation à la prod, avec des coûts d\'inférence maîtrisés.',
-        stack: ['RAG', 'Agents', 'Spring AI', 'Claude', 'Mistral']
     },
     {
         title: 'Mise en production',
@@ -32,12 +37,16 @@ const forces = [
 
 const inventory = [
     {
-        title: 'Architecture logicielle',
-        items: ['Java (8 → 25)', 'Spring', 'DDD', 'Architecture hexagonale', 'Clean Architecture', 'CQRS', 'Event Sourcing', 'Microservices', 'Monolithe modulaire', 'PostgreSQL', 'MongoDB', 'Hibernate', 'Flyway', 'Kafka', 'SQL', 'API REST', 'Node.js/Express', 'NestJS', 'NestJS/CQRS']
+        title: 'IA en production',
+        items: ['RAG', 'Citations & sources', 'Agents', 'Function Calling', 'Routage multi-modèle', 'Evals', 'LLM as a judge', 'Benchmarks de modèles', 'Vectorisation', 'pgvector', 'Prompt Engineering', 'Spring AI', 'Mistral', 'Gemini', 'OpenAI', 'Vertex AI', 'Assembly AI']
     },
     {
-        title: 'Orchestration IA',
-        items: ['RAG', 'Multi-Agent Systems', 'Function Calling', 'Vectorisation', 'Prompt Engineering', 'Spring AI', 'ChatGPT 4+', 'Claude 3.5+', 'Gemini 2.0+', 'Mistral', 'Vertex AI', 'Assembly AI', 'Claude Code', 'Windsurf', 'IntelliJ Junie', 'Bolt', 'Lovable', 'v0']
+        title: 'Développement agentique',
+        items: ['Claude Code', 'Windsurf', 'IntelliJ Junie', 'Specs & tests comme cadre', 'Revues de code et de sécurité', 'Bolt', 'Lovable', 'v0']
+    },
+    {
+        title: 'Architecture logicielle',
+        items: ['Java (8 → 25)', 'Spring', 'DDD', 'Architecture hexagonale', 'Clean Architecture', 'CQRS', 'Event Sourcing', 'Microservices', 'Monolithe modulaire', 'PostgreSQL', 'MongoDB', 'Hibernate', 'Flyway', 'Kafka', 'SQL', 'API REST', 'Node.js/Express', 'NestJS', 'NestJS/CQRS']
     },
     {
         title: 'Mise en production',
@@ -64,13 +73,13 @@ const Skills = () => {
                 <div className="border border-hairline rounded-md bg-white p-8 md:p-10 mb-12">
                     <p className="font-mono text-xs text-accent mb-3">le combo signature</p>
                     <h3 className="font-display text-2xl md:text-3xl font-semibold tracking-tight text-ink">
-                        Architecture + Orchestration IA
+                        Fonctionnalités IA + Développement agentique
                     </h3>
                     <p className="text-muted leading-relaxed mt-4 max-w-3xl">
-                        Des fondations logicielles qui tiennent (Java, DDD, hexagonal) et des
-                        systèmes IA qui produisent de la valeur en production (RAG, multi-modèle,
-                        agents). C'est la combinaison qui fait passer vos produits de la démo au
-                        système fiable.
+                        Des fonctionnalités IA mesurées avant d'être livrées (RAG, agents, evals),
+                        sur des fondations logicielles qui tiennent (Java, DDD, hexagonal). Et une
+                        équipe qui sait construire avec des agents, cadrés par des specs et des
+                        tests.
                     </p>
                 </div>
 
