@@ -37,18 +37,18 @@ const Services = () => (
 
             {/* L'offre principale : la mission, et la montée en compétences agentique de l'équipe */}
             <div className="grid md:grid-cols-2 gap-6 items-stretch">
-                <ServiceCard label="le cœur" title="Lead AI Engineer en mission">
+                <ServiceCard label="le cœur" title="AI Engineer en mission">
                     Intégré à votre équipe produit, je construis les fonctionnalités IA de votre
-                    produit : RAG, agents, evals. Je les fiabilise avec des benchmarks et du LLM as
-                    a judge avant chaque changement de modèle, et je fais monter l'équipe en
-                    développement agentique.
+                    produit en Java avec Spring AI : RAG, agents IA, LLM. Je les fiabilise avec des
+                    benchmarks et du LLM as a judge avant chaque changement de modèle, et je fais
+                    monter l'équipe en développement agentique.
                 </ServiceCard>
 
                 <ServiceCard label="avec votre équipe" title="Accompagnement au développement agentique">
                     Claude Code sur tout le cycle : fonctionnalités, tests, montées de version,
                     infra, revues de code et de sécurité. Toujours cadré par des specs et des tests.
                     <span className="block mt-3 text-ink">
-                        C'est ma pratique au quotidien, et celle que j'ai transmise à l'équipe de Legipilot.
+                        C'est ma pratique au quotidien, et celle que j'ai transmise à l'équipe de LégiPilot.
                     </span>
                 </ServiceCard>
             </div>

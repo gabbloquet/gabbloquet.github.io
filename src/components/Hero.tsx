@@ -1,6 +1,6 @@
-import {Mail} from 'lucide-react';
+import {Download, Mail} from 'lucide-react';
 import {GithubIcon, LinkedinIcon} from './icons';
-import {CALENDLY_URL, EMAIL, GITHUB_URL, LINKEDIN_URL} from '../constants';
+import {CV_URL, EMAIL, GITHUB_URL, LINKEDIN_URL} from '../constants';
 
 const Hero = () => {
     const scrollToCaseStudies = () => {
@@ -13,7 +13,7 @@ const Hero = () => {
                 <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
                     <div className="lg:col-span-8">
                         <p className="font-mono text-sm text-accent mb-6">
-                            // disponible · valence (26)
+                            // freelance · lyon
                         </p>
 
                         <h1 className="font-display text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-ink">
@@ -21,29 +21,30 @@ const Hero = () => {
                         </h1>
 
                         <h2 className="font-display text-xl md:text-2xl font-medium text-ink mt-5">
-                            Lead AI Engineer · CTO
+                            AI Engineer
                         </h2>
 
-                        <p className="text-lg font-medium text-ink leading-relaxed mt-4 max-w-2xl">
-                            Des fonctionnalités IA qui <span className="text-accent">tiennent en production</span>.
+                        <p className="font-mono text-sm md:text-base text-ink mt-3">
+                            Java · Spring AI · Agents IA · RAG · LLM
                         </p>
 
                         <p className="text-lg text-muted leading-relaxed mt-6 max-w-2xl">
-                            Je construis les fonctionnalités IA de votre produit, et je fais monter
-                            l'équipe en développement agentique. J'ai construit seul la tech de
-                            Justiana, un SaaS IA, jusqu'à 41 clients payants : RAG avec citations,
-                            plusieurs modèles avec routage par cas d'usage, benchmarks et LLM as a
-                            judge avant chaque changement de modèle.
+                            Je construis des fonctionnalités IA en production, en Java avec Spring AI :
+                            RAG, agents IA, LLM. Plus de 8 ans d'ingénierie logicielle, avec des
+                            missions chez Decathlon et Leroy Merlin (Adeo). J'ai construit seul la
+                            tech de Justiana, un SaaS d'assistance juridique par IA utilisé par une
+                            quarantaine de clients payants, avec des benchmarks et du LLM as a judge
+                            avant chaque changement de modèle.
                         </p>
 
                         <div className="flex flex-col sm:flex-row gap-4 mt-10 print:hidden">
                             <a
-                                href={CALENDLY_URL}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center px-6 py-3 bg-accent text-paper font-medium rounded-md hover:bg-accent-dark transition-colors"
+                                href={CV_URL}
+                                download
+                                className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-accent text-paper font-medium rounded-md hover:bg-accent-dark transition-colors"
                             >
-                                Réserver un échange
+                                <Download size={18}/>
+                                Télécharger mon CV
                             </a>
                             <button
                                 onClick={scrollToCaseStudies}

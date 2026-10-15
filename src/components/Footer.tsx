@@ -1,7 +1,7 @@
 import {Mail} from 'lucide-react';
 import {Link} from 'react-router';
 import {GithubIcon, LinkedinIcon} from './icons';
-import {EMAIL, GITHUB_URL, LINKEDIN_URL, LOCATION, PHONE_DISPLAY, PHONE_HREF} from '../constants';
+import {EMAIL, GITHUB_URL, LINKEDIN_URL, LOCATION} from '../constants';
 
 const socialLinks = [
   {icon: GithubIcon, url: GITHUB_URL, label: 'GitHub'},
@@ -30,7 +30,7 @@ const Footer = () => {
           <div className="md:col-span-2">
             <h3 className="font-display text-xl font-semibold mb-4">Gabin Bloquet</h3>
             <p className="text-paper/70 mb-2 leading-relaxed">
-              Lead AI Engineer · CTO. Des fonctionnalités IA qui tiennent en production.
+              AI Engineer · Java · Spring AI · Agents IA · RAG · LLM.
             </p>
             <p className="font-mono text-xs text-paper/50 mb-4">
               // je build des systèmes qui tiennent en production, pas des démos.
@@ -86,9 +86,6 @@ const Footer = () => {
                 className="hover:text-paper transition-colors block break-all"
               >
                 {EMAIL}
-              </a>
-              <a href={PHONE_HREF} className="hover:text-paper transition-colors block">
-                {PHONE_DISPLAY}
               </a>
             </div>
           </div>

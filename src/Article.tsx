@@ -18,7 +18,7 @@ import {LinkedinIcon, TwitterIcon} from './components/icons';
 import {ArticleService} from './articleService.js';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
-import {CALENDLY_URL} from './constants';
+import {CV_URL} from './constants';
 
 const Article = () => {
     const {id} = useParams();
@@ -268,7 +268,7 @@ const Article = () => {
                             <div className="flex-1">
                                 <h3 className="font-display text-lg font-semibold text-ink mb-2">Gabin Bloquet</h3>
                                 <p className="text-muted mb-4 leading-relaxed">
-                                    Lead AI Engineer · CTO.
+                                    AI Engineer · Java · Spring AI.
                                     Je partage mes retours d'expérience sur l'architecture,
                                     le craft et l'IA en production.
                                 </p>
@@ -280,12 +280,11 @@ const Article = () => {
                                         Voir mon profil
                                     </Link>
                                     <a
-                                        href={CALENDLY_URL}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
+                                        href={CV_URL}
+                                        download
                                         className="text-accent hover:text-accent-dark font-medium transition-colors"
                                     >
-                                        Réserver un échange
+                                        Télécharger mon CV
                                     </a>
                                 </div>
                             </div>

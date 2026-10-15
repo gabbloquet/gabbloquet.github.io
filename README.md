@@ -1,9 +1,9 @@
 # Gabin Bloquet : site freelance
 
-Site de Gabin Bloquet, **Lead AI Engineer · CTO** : des fonctionnalités IA qui tiennent
-en production. Un site qui présente l'offre (Lead AI Engineer en mission, accompagnement
-au développement agentique, direction technique fractionnée, audit au forfait), met en
-avant des études de cas et pousse vers la réservation d'un échange.
+Site de Gabin Bloquet, **AI Engineer** freelance basé à Lyon : Java · Spring AI · Agents IA ·
+RAG · LLM. Un site qui présente l'offre (AI Engineer en mission, accompagnement au
+développement agentique, direction technique fractionnée, audit au forfait), met en avant
+des études de cas et pousse vers le téléchargement du CV.
 
 ![application.png](application.png)
 
@@ -59,7 +59,7 @@ src/
 │   ├── SectionHeader.tsx  # En-tête commun (eyebrow mono + titre)
 │   └── icons.tsx          # SVG GitHub/LinkedIn/Twitter inline
 ├── articles/        # Articles de blog en Markdown
-├── constants.ts     # Email, URL Calendly, téléphone, localisation, liens
+├── constants.ts     # Email, URL du CV, localisation, liens
 ├── Home.tsx         # Page d'accueil (composition des sections)
 ├── Blog.tsx         # Liste des articles
 ├── Article.tsx      # Page article
@@ -69,17 +69,16 @@ src/
 ## Fonctionnalités
 
 - **Offre** — section « Ce que je fais pour vous » (Construire · Fiabiliser ·
-  Transmettre) : Lead AI Engineer en mission, accompagnement au développement
+  Transmettre) : AI Engineer en mission, accompagnement au développement
   agentique, direction technique fractionnée, audit au forfait
 - **Études de cas** — format Problème → Ce que j'ai fait → Résultat
-  (Justiana, Legipilot, Decathlon)
+  (Justiana, LégiPilot, Decathlon Digital)
 - **Compétences** — combo signature « Fonctionnalités IA + Développement agentique »,
   forces en avant et inventaire complet repliable
 - **Témoignages** — recommandations LinkedIn en rotation sobre
 - **Blog** — articles avec recherche et filtres par catégorie
-- **CTA « Réserver un échange »** — réservation directe via Calendly
+- **CTA « Télécharger mon CV »** — PDF servi depuis `public/assets/doc/`
   (repli email), URL centralisée dans `constants.ts`
-- **CV téléchargeable** — export PDF via `window.print()` avec styles dédiés
 - **Responsive** — mobile, tablette et desktop ; focus clavier visible, contraste AA
 
 ## Déploiement

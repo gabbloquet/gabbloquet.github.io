@@ -19,38 +19,38 @@ const caseStudies: CaseStudy[] = [
     {
         company: 'Justiana',
         tagline: 'SaaS legaltech pour les élus de CSE',
-        role: 'Cofondateur & CTPO',
-        period: '2024 → aujourd\'hui',
+        role: 'CTPO · Lead AI Engineer',
+        period: 'nov. 2024 → aujourd\'hui',
         problem:
             'Les élus de CSE doivent appliquer un droit du travail complexe et mouvant, sans juriste à leurs côtés ni outil pensé pour leur rôle.',
         action:
             'Cofondé le produit et construit seul toute la partie tech : architecture, UX, développement, et une assistance juridique en RAG avec citations, plusieurs modèles avec routage par cas d\'usage, déployée et exploitée sur Kubernetes.',
         result:
-            'Une plateforme en production réelle : 41 clients payants, benchmarks et LLM as a judge avant chaque changement de modèle, coûts d\'inférence maîtrisés par le routage.',
+            'Une plateforme en production réelle : une quarantaine de clients payants, benchmarks et LLM as a judge avant chaque changement de modèle, coûts d\'inférence maîtrisés par le routage.',
         stack: ['SaaS', 'RAG avec citations', 'Routage multi-modèle', 'LLM as a judge', 'Kubernetes', 'Claude Code'],
         link: 'https://app.justiana.fr/',
         linkLabel: 'app.justiana.fr'
     },
     {
-        company: 'Legipilot',
+        company: 'LégiPilot',
         tagline: 'Assistance juridique intelligente pour RH et dirigeants de TPE/PME',
-        role: 'CTO fractionné',
-        period: '2025 → 2026',
+        role: 'CTO · Lead AI Engineer',
+        period: 'juin 2025 → mars 2026',
         problem:
             'Les RH et dirigeants de TPE/PME n\'ont ni juriste interne ni temps à y consacrer : l\'accès au droit doit devenir simple, fiable et rapide.',
         action:
             'Développé entièrement le MVP, de l\'architecture au déploiement, puis structuré l\'équipe technique : standards de qualité, code reviews, roadmap.',
         result:
-            'MVP livré en production en 1 mois, puis équipe technique structurée (3 personnes) et formée au développement agentique pour le faire évoluer.',
+            'MVP livré en production en 1 mois, puis 2 développeurs recrutés et formés (DDD, CI/CD, développement agentique) pour le faire évoluer.',
         stack: ['Next.js', 'Java', 'Chat IA', 'IA multi-usages', 'Scaleway', 'Kubernetes', 'Legal Tech'],
         link: 'https://app.legipilot.com/',
         linkLabel: 'app.legipilot.com'
     },
     {
-        company: 'Decathlon',
+        company: 'Decathlon Digital',
         tagline: 'Rental Management System : la location chez Decathlon',
-        role: 'Senior Software Engineer',
-        period: '2023 → 2024',
+        role: 'Senior Software Engineer · Coach Craft',
+        period: 'oct. 2023 → nov. 2024',
         problem:
             'Un système de gestion de location à reconcevoir pour soutenir l\'offre de location de Decathlon, avec des exigences fortes de robustesse et d\'évolutivité.',
         action:
@@ -113,15 +113,16 @@ const CaseStudies = () => (
             <div>
                 {caseStudies.map((study) => (
                     <article key={study.company} className="border-t border-hairline py-12">
-                        <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 mb-8">
+                        <div className="flex flex-col gap-2 mb-8">
                             <h3 className="font-display text-2xl font-semibold text-ink">
-                                {study.company}
-                                <span className="font-sans font-normal text-muted text-lg">
-                                    {' '}· {study.tagline}
+                                {study.role}
+                                <span className="font-mono font-normal text-muted text-sm whitespace-nowrap">
+                                    {' '}({study.period})
                                 </span>
                             </h3>
-                            <p className="font-mono text-sm text-muted shrink-0">
-                                {study.role} · {study.period}
+                            <p className="text-lg text-muted">
+                                <span className="font-medium text-ink">{study.company}</span>
+                                {' '}· {study.tagline}
                             </p>
                         </div>
 

@@ -1,7 +1,7 @@
 import {useEffect, useState} from 'react';
 import {Link, useLocation} from 'react-router';
 import {Menu, X} from 'lucide-react';
-import {CALENDLY_URL} from '../constants';
+import {CV_URL} from '../constants';
 
 const navItems = [
     {id: 'services', label: 'Services'},
@@ -90,12 +90,11 @@ const Navigation = () => {
                         </Link>
 
                         <a
-                            href={CALENDLY_URL}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                            href={CV_URL}
+                            download
                             className="px-4 py-2 bg-accent text-paper text-sm font-medium rounded-md hover:bg-accent-dark transition-colors"
                         >
-                            Réserver un échange
+                            Télécharger mon CV
                         </a>
                     </div>
 
@@ -145,12 +144,11 @@ const Navigation = () => {
                         </Link>
 
                         <a
-                            href={CALENDLY_URL}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                            href={CV_URL}
+                            download
                             className="block mx-3 my-2 px-4 py-2 bg-accent text-paper text-center text-base font-medium rounded-md hover:bg-accent-dark transition-colors"
                         >
-                            Réserver un échange
+                            Télécharger mon CV
                         </a>
                     </div>
                 )}

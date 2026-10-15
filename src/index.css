@@ -102,7 +102,7 @@ body {
   color: var(--color-paper);
 }
 
-/* Print styles : le bouton "Télécharger mon CV" imprime le parcours seul */
+/* Print styles : l'impression navigateur ne garde que le parcours (le CV PDF est en téléchargement) */
 @media print {
   .no-print,
   nav,

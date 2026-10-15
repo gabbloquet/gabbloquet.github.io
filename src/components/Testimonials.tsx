@@ -15,13 +15,13 @@ const testimonials: Testimonial[] = [
     {
         quote: 'Cela fait six mois que Gabin nous accompagne comme CTO à temps partagé. Il a fait un boulot solide et structurant sur la conception et la mise en place de notre SaaS, en posant des fondations techniques robustes et performantes. Ses choix technologiques sont toujours réfléchis, pragmatiques et orientés long terme. Je le recommande sans hésiter.',
         author: 'Marin de Surirey',
-        role: 'Co-fondateur & CEO, Legipilot',
+        role: 'Co-fondateur · CEO, LégiPilot',
         meta: '// via linkedin · client'
     },
     {
         quote: 'J\'ai eu le plaisir de travailler avec Gabin dans un contexte particulièrement exigeant, où il a su apporter bien plus que son expertise technique. Sa capacité à prendre de la hauteur sur les sujets d\'architecture, à structurer les réflexions et à accompagner les équipes dans le cadrage des projets a été un véritable atout. Toujours force de proposition, il a su conjuguer expertise, pragmatisme et pédagogie pour faire avancer les sujets dans un environnement complexe. Au-delà de ses compétences, j\'ai particulièrement apprécié son professionnalisme, son implication et la qualité des échanges que nous avons eus tout au long de notre collaboration.',
         author: 'Mélanie Kieffer',
-        role: 'Global Product Manager, Val Solutions',
+        role: 'Global Product Manager, éditeur de logiciels',
         meta: '// en privé'
     },
     {

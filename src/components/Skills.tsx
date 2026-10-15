@@ -6,7 +6,7 @@ const forces = [
     {
         title: 'IA en production',
         detail: 'RAG avec citations, agents, plusieurs modèles avec routage par cas d\'usage, et des evals (benchmarks, LLM as a judge) avant chaque changement de modèle.',
-        stack: ['RAG', 'Agents', 'Evals', 'LLM as a judge', 'Spring AI']
+        stack: ['Java', 'Spring AI', 'Python', 'RAG', 'Agents IA', 'LLM as a judge']
     },
     {
         title: 'Développement agentique',
@@ -29,7 +29,7 @@ const forces = [
         stack: ['React', 'TypeScript', 'Next.js', 'Vite']
     },
     {
-        title: 'Craft & transmission',
+        title: 'Craft · Transmission',
         detail: 'TDD, BDD, Event Storming, et le coaching d\'équipe pour que la qualité reste après mon départ.',
         stack: ['TDD', 'BDD', 'Event Storming', 'Coaching']
     }
@@ -38,7 +38,7 @@ const forces = [
 const inventory = [
     {
         title: 'IA en production',
-        items: ['RAG', 'Citations & sources', 'Agents', 'Function Calling', 'Routage multi-modèle', 'Evals', 'LLM as a judge', 'Benchmarks de modèles', 'Vectorisation', 'pgvector', 'Prompt Engineering', 'Spring AI', 'Mistral', 'Gemini', 'OpenAI', 'Vertex AI', 'Assembly AI']
+        items: ['RAG', 'Citations & sources', 'Agents', 'Function Calling', 'Routage multi-modèle', 'Evals', 'LLM as a judge', 'Benchmarks de modèles', 'Vectorisation', 'pgvector', 'Prompt Engineering', 'Java', 'Spring AI', 'Python', 'Mistral', 'Gemini', 'OpenAI', 'Vertex AI', 'Assembly AI']
     },
     {
         title: 'Développement agentique',
@@ -57,7 +57,7 @@ const inventory = [
         items: ['React.js', 'Next.js', 'Vue.js', 'Svelte', 'Angular', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'SASS/SCSS', 'Vite', 'Webpack', 'ESLint/Prettier', 'Zustand', 'Redux', 'RxJS', 'Storybook']
     },
     {
-        title: 'Craft & transmission',
+        title: 'Craft · Transmission',
         items: ['TDD', 'BDD', 'Example Mapping', 'Event Storming', 'Pair/Mob Programming', 'Jest', 'Vitest', 'React Testing Library', 'Playwright', 'Cypress', 'JGiven', 'Mockito', 'Code Review', 'ADRs', 'Tech Lead', 'Coaching', 'Formation', 'Recrutement']
     }
 ];
