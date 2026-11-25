@@ -26,7 +26,7 @@ const caseStudies: CaseStudy[] = [
         action:
             'Cofondé le produit et construit seul toute la partie tech : architecture, UX, développement, et une assistance juridique en RAG avec citations, plusieurs modèles avec routage par cas d\'usage, déployée et exploitée sur Kubernetes.',
         result:
-            'Une plateforme en production réelle : une quarantaine de clients payants, benchmarks et LLM as a judge avant chaque changement de modèle, coûts d\'inférence maîtrisés par le routage.',
+            'Une plateforme en production réelle : une quarantaine de clients, benchmarks et LLM as a judge avant chaque changement de modèle, coûts d\'inférence maîtrisés par le routage.',
         stack: ['SaaS', 'RAG avec citations', 'Routage multi-modèle', 'LLM as a judge', 'Kubernetes', 'Claude Code'],
         link: 'https://app.justiana.fr/',
         linkLabel: 'app.justiana.fr'

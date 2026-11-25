@@ -35,7 +35,7 @@ const Resume = () => {
       logo: "/assets/img/logos/parcours/justiana.png",
       location: "Lille",
       period: "Novembre 2024 - Aujourd'hui",
-      description: "Je suis en charge de la stratégie produit, de l'expérience utilisateur et du développement technologique de notre solution SaaS IA dédiée aux élus de CSE, que j'ai construite seul côté tech, aujourd'hui utilisée par une quarantaine de clients payants. Mes missions principales sont :",
+      description: "Je suis en charge de la stratégie produit, de l'expérience utilisateur et du développement technologique de notre solution SaaS IA dédiée aux élus de CSE, que j'ai construite seul côté tech, aujourd'hui utilisée par une quarantaine de clients. Mes missions principales sont :",
       achievements: [
         "Vision et stratégie produit : Définir et piloter la roadmap produit en adéquation avec les besoins des utilisateurs et les tendances du marché.",
         "Expérience Utilisateur (UX/UI) : Concevoir une interface intuitive et efficace pour améliorer l'engagement et la satisfaction des clients.",

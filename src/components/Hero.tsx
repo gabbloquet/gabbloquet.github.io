@@ -33,7 +33,7 @@ const Hero = () => {
                             RAG, agents IA, LLM. Plus de 8 ans d'ingénierie logicielle, avec des
                             missions chez Decathlon et Leroy Merlin (Adeo). J'ai construit seul la
                             tech de Justiana, un SaaS d'assistance juridique par IA utilisé par une
-                            quarantaine de clients payants, avec des benchmarks et du LLM as a judge
+                            quarantaine de clients, avec des benchmarks et du LLM as a judge
                             avant chaque changement de modèle.
                         </p>
 

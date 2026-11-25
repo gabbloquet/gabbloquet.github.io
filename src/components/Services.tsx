@@ -54,11 +54,6 @@ const Services = () => (
             </div>
 
             <div className="space-y-6 mt-6">
-                <ServiceRow label="dans la durée" title="Direction technique fractionnée (CTO)">
-                    Je tiens le rôle de CTO sur vos sujets stratégiques : architecture,
-                    roadmap, qualité, équipe.
-                </ServiceRow>
-
                 <ServiceRow label="au forfait" title="Audit de votre système">
                     Je regarde votre système, je vous dis ce qui tient et ce qui ne tient pas,
                     avec un livrable écrit. Court, à prix fixe.
