@@ -21,15 +21,15 @@ const Hero = () => {
                         </h1>
 
                         <h2 className="font-display text-xl md:text-2xl font-medium text-ink mt-5">
-                            AI Engineer
+                            Lead AI Engineer
                         </h2>
 
                         <p className="font-mono text-sm md:text-base text-ink mt-3">
-                            Java · Spring AI · Agents IA · RAG · LLM
+                            Python · Java · Agents IA · RAG · LLM
                         </p>
 
                         <p className="text-lg text-muted leading-relaxed mt-6 max-w-2xl">
-                            Je construis des fonctionnalités IA en production, en Java avec Spring AI :
+                            Je construis des fonctionnalités IA en production, en Python et en Java :
                             RAG, agents IA, LLM. Plus de 8 ans d'ingénierie logicielle, avec des
                             missions chez Decathlon et Leroy Merlin (Adeo). J'ai construit seul la
                             tech de Justiana, un SaaS d'assistance juridique par IA utilisé par une

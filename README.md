@@ -1,7 +1,7 @@
 # Gabin Bloquet : site freelance
 
-Site de Gabin Bloquet, **AI Engineer** freelance basé à Lyon : Java · Spring AI · Agents IA ·
-RAG · LLM. Un site qui présente l'offre (AI Engineer en mission, accompagnement au
+Site de Gabin Bloquet, **Lead AI Engineer** freelance basé à Lyon : Python · Java · Agents IA ·
+RAG · LLM. Un site qui présente l'offre (Lead AI Engineer en mission, accompagnement au
 développement agentique, audit au forfait), met en avant
 des études de cas et pousse vers le téléchargement du CV.
 
@@ -69,7 +69,7 @@ src/
 ## Fonctionnalités
 
 - **Offre** — section « Ce que je fais pour vous » (Construire · Fiabiliser ·
-  Transmettre) : AI Engineer en mission, accompagnement au développement
+  Transmettre) : Lead AI Engineer en mission, accompagnement au développement
   agentique, audit au forfait
 - **Études de cas** — format Problème → Ce que j'ai fait → Résultat
   (Justiana, LégiPilot, Decathlon Digital)

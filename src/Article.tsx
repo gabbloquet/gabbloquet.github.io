@@ -268,7 +268,7 @@ const Article = () => {
                             <div className="flex-1">
                                 <h3 className="font-display text-lg font-semibold text-ink mb-2">Gabin Bloquet</h3>
                                 <p className="text-muted mb-4 leading-relaxed">
-                                    AI Engineer · Java · Spring AI.
+                                    Lead AI Engineer · Python · Java.
                                     Je partage mes retours d'expérience sur l'architecture,
                                     le craft et l'IA en production.
                                 </p>

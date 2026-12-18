@@ -30,7 +30,7 @@ const Footer = () => {
           <div className="md:col-span-2">
             <h3 className="font-display text-xl font-semibold mb-4">Gabin Bloquet</h3>
             <p className="text-paper/70 mb-2 leading-relaxed">
-              AI Engineer · Java · Spring AI · Agents IA · RAG · LLM.
+              Lead AI Engineer · Python · Java · Agents IA · RAG · LLM.
             </p>
             <p className="font-mono text-xs text-paper/50 mb-4">
               // je build des systèmes qui tiennent en production, pas des démos.

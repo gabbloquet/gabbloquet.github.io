@@ -8,7 +8,7 @@ const Contact = () => (
             <SectionHeader
                 eyebrow="// contact"
                 title="Travaillons ensemble"
-                lede="Des fonctionnalités IA à construire en Java avec Spring AI : RAG, agents IA, LLM ? Parlons-en."
+                lede="Des fonctionnalités IA à construire en Python ou en Java : RAG, agents IA, LLM ? Parlons-en."
             />
 
             <div className="flex flex-col sm:flex-row sm:items-center gap-4 print:hidden">

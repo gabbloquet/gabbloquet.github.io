@@ -6,7 +6,7 @@ const forces = [
     {
         title: 'IA en production',
         detail: 'RAG avec citations, agents, plusieurs modèles avec routage par cas d\'usage, et des evals (benchmarks, LLM as a judge) avant chaque changement de modèle.',
-        stack: ['Java', 'Spring AI', 'Python', 'RAG', 'Agents IA', 'LLM as a judge']
+        stack: ['Python', 'Java', 'Spring AI', 'RAG', 'Agents IA', 'LLM as a judge']
     },
     {
         title: 'Développement agentique',
